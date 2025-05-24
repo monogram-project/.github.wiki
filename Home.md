@@ -1,1 +1,1 @@
-Welcome to the .github wiki!
+This is a repository that is intended to retain organisational policies, templates and workflows.
